@@ -1,0 +1,6 @@
+{
+  "name": "GoFit",
+  "description": "High-performance athletic calibration system. Select your evolutionary path to optimize training, metabolic targets, and performance diets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
